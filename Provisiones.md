@@ -6,31 +6,33 @@
 
 > > Para restaurar energía o salud:
 
-> > > Cocido madrileño
+> > > _Cocido madrileño_
 
 > > > Regenera gran cantidad de vida, pero ralentiza temporalmente.
 
-> > > Albóndigas
+> > > _Albóndigas_
 
 > > > Gracias a ellas se recupera una salud moderada.
 
-> > > Cecina
+> > > _Cecina_
 
 > > > Cura levemente y proporciona resistencia al hambre por más tiempo.
 
-> > > Tortilla de patata
+> > > _Tortilla de patata_
 
 > > > Aumenta la recuperación de energía.
 
-> > > Paella
+> > > _Paella_
 
 > > > Tiene una gran regeneración de vida y energía, pero tarda en consumirse.
 
-> > > Patatas bravas
+> > > _Migas_
 
-> > > 
+> > > Por su sencillez, hasta el siglo XX ha sido un alimento básico para agricultores y ganaderos trashumantes.
 
-> > > Croquetas
+> > > _Fabada_
+
+> > > Recupera salud y da resistencia, pero puede causar un retraso en la movilidad.
 
 > > > Churros
 
