@@ -1,64 +1,50 @@
 > **1.2. Provisiones**
 
-> En el juego, las provisiones son recursos esenciales que el puede encontrar y usar para sobrevivir en el mundo infestado de zombies. Se dividen principalmente en comida y bebida, cada una con efectos específicos.
+> En el juego, las provisiones son recursos esenciales que el puede encontrar y usar para sobrevivir en el mundo infestado de zombies. Se dividen principalmente en comida y bebida, cada una contiene kilocalorias atleatorias, no se predice cuánto alimenta cada alimento.
 
-> > **1.2.1. Comida**
-
-> > Para restaurar energía o salud:
+> > > **1.2.1. Comida**
 
 > > > _Cocido madrileño_
 
-> > > Regenera gran cantidad de vida, pero ralentiza temporalmente.
-
 > > > _Albóndigas_
-
-> > > Gracias a ellas se recupera una salud moderada.
 
 > > > _Cecina_
 
-> > > Cura levemente y proporciona resistencia al hambre por más tiempo.
-
 > > > _Tortilla de patata_
-
-> > > Aumenta la recuperación de energía.
 
 > > > _Paella_
 
-> > > Tiene una gran regeneración de vida y energía, pero tarda en consumirse.
+> > > _Patatas bravas_
+
+> > > _Croquetas_
+
+> > > _Churros_
+
+> > > _Pulpo a la gallega_
+
+> > > _Cucarachas_
+
+> > > _Cucarachas_
 
 > > > _Migas_
 
-> > > Por su sencillez, hasta el siglo XX ha sido un alimento básico para agricultores y ganaderos trashumantes.
-
 > > > _Fabada_
 
-> > > Recupera salud y da resistencia, pero puede causar un retraso en la movilidad.
+> > > _Cachopo_
 
-> > > Churros
+> > > _Torrijas_
 
-> > > Pulpo a la gallega
+> > > _Mejillones_
 
-> > > Cucarachas
+> > > _Pastel_
 
-> > > Migas
+> > > _Pan_
 
-> > > Fabada
+> > > _Canelones_
 
-> > > Cachopo
+> > > _Cola de rata_
 
-> > > Torrijas
-
-> > > Mejillones
-
-> > > Pastel
-
-> > > Pan
-
-> > > Canelones
-
-> > > Cola de rata
-
-> > > Gusanos
+> > > _Gusanos_
 
 > > **1.2.2. Bebida**
 
