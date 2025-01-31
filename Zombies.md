@@ -11,6 +11,7 @@
 > > La putrefacción de este zombie ha alcanzado un nivel peligroso. Al ser atacado, libera gases venenosos o líquidos corrosivos. Es una amenaza tanto física como ambiental. Nadie querría acercarse a ellos, excepto otros zombies en multitudes, quizás...
 
 > > Berserker
+
 > > Es una máquina de destrucción. Son cadáveres reanimados por espíritus. Feroz, impredecible y movido por un desenfreno asesino que lo hace mucho más peligroso que otros zombies. 
 
 > **2.2. Subtipos de zombies**
