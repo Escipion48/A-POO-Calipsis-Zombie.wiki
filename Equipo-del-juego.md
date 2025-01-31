@@ -4,7 +4,7 @@
 
 > > _**Cuchillo**_
 
-> > Potencia: 1 | Alcance: 0 | Número de Dados: 1 | Valor de Éxito: 1
+> > Potencia: 1 | Alcance: 0 | Número de dados: 1 | Valor de éxito: 1
 
 > > Un arma blanca rápida y silenciosa, ideal para el combate cuerpo a cuerpo. Su filo desgarra carne podrida con facilidad. No hace ruido, no gastaba munición, solo requiere precisión… y agallas.
 
@@ -54,7 +54,7 @@
 
 > > Potencia: 3 | Alcance: 2 | Número de dados: 4 | Valor de éxito: 2
 
-> > Explosiva y devastadora, es ideal para eliminar grandes comandos. Tiras la granada, cubres tus oídos y esperas. Un estruendo, y cuando abres los ojos, solo quedan pedazos. En la guerra, simboliza el caos y la sorpresa.
+> > Explosiva y devastadora, es ideal para eliminar grandes comandos. Tiras la granada, cubres tus oídos y esperas. Un estruendo, y cuando abres los ojos, solo quedan pedazos. En la guerra, simboliza el caos y la sorpresa. Este arma puede derrotar a zombies que sean abominación.
 
 > > _**Molotov**_
 
@@ -78,13 +78,13 @@
 
 > > Potencia: 4 | Alcance: 4 | Número de dados: 4 | Valor de éxito: 5
 
-> > Destrucción total a cambio de munición escasa. Apuntas al grupo más grande y disparas. El proyectil vuela, explota y deja un cráter de restos y fuego. Es problemático en espacios cerrados, pero es perfecta para acabar con muchos de una sola vez.
+> > Destrucción total a cambio de munición escasa. Apuntas al grupo más grande y disparas. El proyectil vuela, explota y deja un cráter de restos y fuego. Es problemático en espacios cerrados, pero es perfecta para acabar con muchos de una sola vez. Este arma puede derrotar a zombies que sean abominación.
 
 > > _**Fusil antimaterial**_
 
 > > Potencia: 4 | Alcance: 4 | Número de dados: 1 | Valor de éxito: 5
 
-> > Es un fusil capaz de perforar blindajes y eliminar cualquier objetivo. Es el poder absoluto a la distancia, un solo disparo puede cambiar el curso de la supervivencia. 
+> > Es un fusil capaz de perforar blindajes y eliminar cualquier objetivo. Es el poder absoluto a la distancia, un solo disparo puede cambiar el curso de la supervivencia. Este arma puede derrotar a zombies que sean abominación.
 
 > > _**Sniper**_
 
