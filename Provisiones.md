@@ -48,42 +48,42 @@
 
 > > **1.2.2. Bebida**
 
-> > Cerveza
+> > _Cerveza_
 
-> > Lejía
+> > _Lejía_
 
-> > Batido de proteínas
+> > _Batido de proteínas_
 
-> > Toro rojo
+> > _Toro rojo_
 
-> > Whiskey
+> > _Whiskey_
 
-> > Infusión
+> > _Infusión_
 
-> > Caldo extraño
+> > _Caldo extraño_
 
-> > Sopa de lagarto
+> > _Sopa de lagarto_
 
-> > Kola
+> > _Kola_
 
-> > Bebida isotónica
+> > _Bebida isotónica_
 
-> > Ron
+> > _Ron_
 
-> > Vodka
+> > _Vodka_
 
-> > Agua mineral
+> > _Agua mineral_
 
-> > Salsa de tomate
+> > _Salsa de tomate_
 
-> > Puré de verduras
+> > _Puré de verduras_
 
-> > Leche
+> > _Leche_
 
-> > Horchata
+> > _Horchata_
 
-> > Tinto de verano
+> > _Tinto de verano_
 
-> > Sidra
+> > _Sidra_
 
-> > Zumo
+> > _Zumo_
